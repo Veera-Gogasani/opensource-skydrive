@@ -1,3 +1,31 @@
+# OpenSource SkyDrive: overview in English
+
+> This is a fork. Original project by [vitorjuizz](https://github.com/vitorjuizz/opensource-skydrive), licensed under MIT or Apache 2.0. This overview and its images were added in the fork; the original Portuguese README follows below.
+
+An early-stage, open-source desktop AI agent built in Rust. The goal is an assistant that can see a window you choose, guide you through it and ask before doing anything sensitive.
+
+![How OpenSource SkyDrive works: choose a window, read its items, check the safety policy, then guide or block](docs/images/how-it-works.png)
+
+**Status:** research and early development. On Windows it can read a chosen window and report where a control is. It cannot click or type, and there is no installer yet.
+
+### Screens from the prototype
+
+These show the project's visual prototype with sample data, with the text translated into English. The prototype is not connected to the real driver yet.
+
+**1. Guide:** it points to the right menu and you do the clicking.
+
+![Prototype screen pointing to the File menu, with a Guiding panel and a Stop button](docs/images/guide.png)
+
+**2. Approval:** a sensitive action shows what will happen and asks for permission once.
+
+![Prototype approval card asking whether to allow sending a message once](docs/images/approval.png)
+
+**3. Blocked:** payments can never be approved.
+
+![Prototype message saying a purchase is blocked and nothing was done](docs/images/blocked.png)
+
+---
+
 # OpenSource SkyDrive — mapa e base de produto
 
 Projeto de pesquisa e especificação para um agente de desktop open source inspirado **em funcionalidades observáveis** do Skydive. Não reutiliza código, marca, interface, telemetria ou protocolos proprietários.

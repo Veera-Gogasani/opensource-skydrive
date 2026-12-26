@@ -8,6 +8,8 @@ An early-stage, open-source desktop AI agent built in Rust. The goal is an assis
 
 **Status:** research and early development. On Windows it can read a chosen window and report where a control is. It cannot click or type, and there is no installer yet.
 
+**[Try the clickable demo](https://veera-gogasani.github.io/opensource-skydrive/)**: the visual prototype in English, with sample data. It does not control your computer.
+
 ### Screens from the prototype
 
 These show the project's visual prototype with sample data, with the text translated into English. The prototype is not connected to the real driver yet.
